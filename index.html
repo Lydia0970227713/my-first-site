@@ -16,6 +16,7 @@
 <section id="model" aria-label="大樓三維量體">
   <canvas id="gl" aria-label="松江聯邦大樓 14 層量體，可拖曳旋轉"></canvas>
   <div id="labels" aria-hidden="true"></div>
+  <ul id="legend"><li class="known">深灰：有樓層資料</li><li class="unknown">淺灰：依截圖推估</li></ul>
   <p id="hint">拖曳可以轉動大樓</p>
   <button id="reset" type="button" hidden>回到本章視角</button>
 </section>
@@ -36,16 +37,16 @@
   <article data-title="案子介紹">
     <p class="mark"><b>01</b>案子介紹</p>
     <h2>長邊朝南，<br>正對南京東路</h2>
-    <p class="lede">大樓的長邊沿著南京東路展開，西側是伊通街。這個方位決定了哪一面曬得到太陽，也影響風怎麼繞過去。下圖圓圈範圍裡，它是少數 12 層以上的大樓。</p>
+    <p class="lede">大樓的長邊沿著南京東路展開，西側是伊通街。這個方位決定了哪一面曬得到太陽，也影響風怎麼繞過去。周圍有樓層資料的建築裡，只有少數和它一樣超過 12 層。</p>
     <dl class="figs two">
       <div><dd><i>約</i>49 × 28<small>m</small></dd><dt>長 × 寬（地圖量測）</dt></div>
       <div><dd>4.85<small>m</small></dd><dt>1 樓高度；2 樓以上 2.85–3.00 m</dt></div>
     </dl>
     <figure>
       <button type="button" class="zoom" aria-label="放大周邊樓層數圖"><img src="images/floors.jpg" width="1020" height="1020" alt="周邊建築樓層數圖，本案為深藍色，屬於 12 到 15 層"><span class="ring" style="left:50.2%;top:50.2%"></span></button>
-      <figcaption>周邊樓層數。顏色由淺到深為 1–4、5–7、8–11、12–15 層；橘圈是本案。上方為北。</figcaption>
+      <figcaption>周邊樓層數。顏色由淺到深為 1–4、5–7、8–11、12–15 層；橘圈是本案，上方為北。沒有樓層資料的建築也顯示成最淺色，實際可能更高。</figcaption>
     </figure>
-    <p class="src">出處：高度與樓層依使用執照存根 67 使字第 1403 號；長寬由 OpenStreetMap 輪廓量得，非正式測量。樓層圖為專案提供的分析截圖，圖資 © OpenMapTiles、OpenStreetMap 貢獻者，臺北市政府開放資料。</p>
+    <p class="src">出處：高度與樓層依使用執照存根 67 使字第 1403 號；長寬由 OpenStreetMap 輪廓量得，非正式測量。灰模的輪廓與樓層取自 OpenStreetMap，高度為示意：每層借用本案平均層高約 3.06 m；沒有樓層資料的，依專案提供的截圖推估。樓層圖為專案提供的分析截圖，圖資 © OpenMapTiles、OpenStreetMap 貢獻者，臺北市政府開放資料。</p>
   </article>
 
   <article data-title="設計重點">
@@ -64,13 +65,13 @@
       </figure>
     </div>
     <p class="todo"><b>對應的設計做法</b><mark>待補</mark></p>
-    <p class="src">出處：專案提供的分析截圖，圖資 © OpenMapTiles、OpenStreetMap 貢獻者。右側的太陽路徑與影子（冬至正午）依基地緯度計算，為示意；未計周邊建築遮擋。</p>
+    <p class="src">出處：專案提供的分析截圖，圖資 © OpenMapTiles、OpenStreetMap 貢獻者。右側的太陽路徑與影子（冬至正午）依基地緯度計算，為示意；影子依模型高度算出。風場圖可能把部分鄰房當成低樓層，風的結果仍待確認。</p>
   </article>
 
   <article data-title="成果圖">
     <p class="mark"><b>03</b>成果圖</p>
     <h2>放回街區，<br>日照和風才看得懂</h2>
-    <p class="lede">從北往南看，低矮街區緊貼著大樓背後，正是冬天影子落下的地方。從南往北看，南京東路讓南面有了開口；不過冬至正午，對街高樓的影子會橫過馬路，伸到大樓前方。</p>
+    <p class="lede">從北往南看，一排排街屋緊貼著大樓背後，正是冬天影子落下的地方。從南往北看，南京東路讓南面有了開口；不過冬至正午，對街高樓的影子會橫過馬路，伸到大樓前方。</p>
     <figure>
       <button type="button" class="zoom" aria-label="放大由北往南的街區量體圖"><img src="images/view-north.jpg" width="1300" height="586" alt="由北往南看基地周邊量體，紅圈標示本案"></button>
       <figcaption>由北往南看；紅圈是本案。</figcaption>
