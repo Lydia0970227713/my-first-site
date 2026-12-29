@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>松江聯邦大樓｜基地分析</title>
+<meta name="description" content="從日照、風和周邊環境，看懂松江聯邦大樓的基地。">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <strong>松江聯邦大樓</strong><span>基地分析</span>
+</header>
+
+<section id="model" aria-label="大樓三維量體">
+  <canvas id="gl" aria-label="松江聯邦大樓 14 層量體，可拖曳旋轉"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <p id="hint">拖曳可以轉動大樓</p>
+  <button id="reset" type="button" hidden>回到本章視角</button>
+</section>
+
+<main id="panel">
+  <article data-title="封面">
+    <p class="mark"><b>00</b>臺北市中山區南京東路二段 137 號</p>
+    <h1>從日照和風，<br>看懂這棟大樓</h1>
+    <p class="lede">松江聯邦大樓站在南京東路與伊通街口。先看太陽從哪裡照、風怎麼繞，再看周邊的房子，就能讀懂它所在的基地。</p>
+    <dl class="figs">
+      <div><dd>14<small>層</small></dd><dt>地上樓層<br>（地下 2 層）</dt></div>
+      <div><dd>42.8<small>m</small></dd><dt>建築高度</dt></div>
+      <div><dd>67<small>年</small></dd><dt>完工年份<br>（民國）</dt></div>
+    </dl>
+    <p class="src">出處：使用執照存根，67 使字第 1403 號。</p>
+  </article>
+
+  <article data-title="案子介紹">
+    <p class="mark"><b>01</b>案子介紹</p>
+    <h2>長邊朝南，<br>正對南京東路</h2>
+    <p class="lede">大樓的長邊沿著南京東路展開，西側是伊通街。這個方位決定了哪一面曬得到太陽，也影響風怎麼繞過去。下圖圓圈範圍裡，它是少數 12 層以上的大樓。</p>
+    <dl class="figs two">
+      <div><dd><i>約</i>49 × 28<small>m</small></dd><dt>長 × 寬（地圖量測）</dt></div>
+      <div><dd>4.85<small>m</small></dd><dt>1 樓高度；2 樓以上 2.85–3.00 m</dt></div>
+    </dl>
+    <figure>
+      <button type="button" class="zoom" aria-label="放大周邊樓層數圖"><img src="images/floors.jpg" width="1020" height="1020" alt="周邊建築樓層數圖，本案為深藍色，屬於 12 到 15 層"><span class="ring" style="left:50.2%;top:50.2%"></span></button>
+      <figcaption>周邊樓層數。顏色由淺到深為 1–4、5–7、8–11、12–15 層；橘圈是本案。上方為北。</figcaption>
+    </figure>
+    <p class="src">出處：高度與樓層依使用執照存根 67 使字第 1403 號；長寬由 OpenStreetMap 輪廓量得，非正式測量。樓層圖為專案提供的分析截圖，圖資 © OpenMapTiles、OpenStreetMap 貢獻者，臺北市政府開放資料。</p>
+  </article>
+
+  <article data-title="設計重點">
+    <p class="mark"><b>02</b>設計重點</p>
+    <h2>南面迎著太陽，<br>風從兩側繞開</h2>
+    <p class="lede">冬天中午，太陽在正南方低低照來，南面的長邊直接受光，影子落在北側街區。夏天中午，太陽幾乎在頭頂，受照最多的換成屋頂。風場圖上，氣流碰到大樓後，會從兩側彎著繞開。</p>
+    <ul class="key"><li class="summer">夏至太陽路徑</li><li class="winter">冬至太陽路徑</li></ul>
+    <div class="pair">
+      <figure>
+        <button type="button" class="zoom" aria-label="放大太陽路徑圖"><img src="images/sunpath.jpg" width="1010" height="1010" alt="基地太陽路徑圖，標示夏至、春秋分與冬至的太陽位置"></button>
+        <figcaption>太陽路徑。橘線夏至、紅線春秋分、藍線冬至。</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="zoom" aria-label="放大風場圖"><img src="images/wind.jpg" width="1020" height="1020" alt="基地風場圖，流線在大樓兩側彎曲"><span class="ring" style="left:50.4%;top:50%"></span></button>
+        <figcaption>風場；橘圈是本案。季節與風的來向：<mark>待補</mark></figcaption>
+      </figure>
+    </div>
+    <p class="todo"><b>對應的設計做法</b><mark>待補</mark></p>
+    <p class="src">出處：專案提供的分析截圖，圖資 © OpenMapTiles、OpenStreetMap 貢獻者。右側的太陽路徑與影子（冬至正午）依基地緯度計算，為示意；未計周邊建築遮擋。</p>
+  </article>
+
+  <article data-title="成果圖">
+    <p class="mark"><b>03</b>成果圖</p>
+    <h2>放回街區，<br>日照和風才看得懂</h2>
+    <p class="lede">從北往南看，低矮街區緊貼著大樓背後，正是冬天影子落下的地方。從南往北看，南京東路讓南面有了開口；不過冬至正午，對街高樓的影子會橫過馬路，伸到大樓前方。</p>
+    <figure>
+      <button type="button" class="zoom" aria-label="放大由北往南的街區量體圖"><img src="images/view-north.jpg" width="1300" height="586" alt="由北往南看基地周邊量體，紅圈標示本案"></button>
+      <figcaption>由北往南看；紅圈是本案。</figcaption>
+    </figure>
+    <figure>
+      <button type="button" class="zoom" aria-label="放大由南往北的街區量體圖"><img src="images/view-south.jpg" width="1300" height="418" alt="由南往北看基地周邊量體，紅圈標示本案"></button>
+      <figcaption>由南往北看；紅圈是本案。</figcaption>
+    </figure>
+    <p class="todo"><b>正式成果圖</b><mark>待補</mark></p>
+    <p class="src">出處：專案提供的分析截圖，圖資 © OpenMapTiles、OpenStreetMap 貢獻者，臺北市政府行道樹及公園樹木分布圖（政府資料開放授權條款第 1 版）。</p>
+  </article>
+</main>
+
+<nav id="rail" aria-label="章節">
+  <ol id="chapters"></ol>
+  <button id="prev" type="button" aria-label="上一章">←</button>
+  <button id="next" type="button" aria-label="下一章">→</button>
+</nav>
+
+<dialog id="viewer" aria-label="放大圖片"><img alt=""><p></p><button type="button">關閉</button></dialog>
+
+<script src="vendor/three.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
